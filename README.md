@@ -1,16 +1,28 @@
-## Hi there 👋
+# ¡Hola, soy Patrick Mandujano! 👋 / Hi, I'm Patrick Mandujano! 👋
 
-<!--
-**PatrickMandujano/PatrickMandujano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[🇪🇸 Español](#-sobre-mí) | [🇺🇸 English](#-about-me)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🇪🇸 Sobre mí
+- 🔭 Actualmente soy estudiante de Computación e Informática en Cibertec
+- 🌱 Aprendiendo 
+- 💬 Pregúntame sobre...
+- 📫 Cómo contactarme: https://linkedin.com/in/patrick-mandujano-ingaruca/
+
+## 🛠 Habilidades / Skills
+- **Lenguajes:** Java, C#, Kotlin, Swift
+- **Herramientas:** Git, Docker,
+- **Backend**: ** Spring Boot, Spring Framework, Spring Cloud, Spring Data, Spring JPA, Spring Security, .NET 8+.
+- **Frontend**: ** Angular, React, Razor Pages, Bootstrap, Vue.js.
+
+---
+
+## 🇺🇸 About Me
+- 🔭 I'm currently studying...
+- 🌱 Learning...
+- 💬 Ask me about...
+- 📫 How to reach me: https://linkedin.com/in/patrick-mandujano-ingaruca/
+
+
+
