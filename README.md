@@ -2,8 +2,7 @@
 
 ## 🇪🇸 Sobre mí / 🇺🇸 About Me
 - 🔭 Actualmente soy estudiante de Computación e Informática en Cibertec
-- 🌱 Aprendiendo 
-- 💬 Pregúntame sobre...
+- 🌱 Aprendiendo más sobre aplicaciones con microservicios, despliegues con Docker y orquestación con K8s.
 - 📫 Cómo contactarme: https://linkedin.com/in/patrick-mandujano-ingaruca/
 
 ## 🛠 Habilidades / Skills
